@@ -1,0 +1,14 @@
+{
+  "embedding": "YAMNet",
+  "mode": "mean pooling",
+  "classes": [
+    "alarms",
+    "impulsive",
+    "mechanical",
+    "speech"
+  ],
+  "embedding_dim": 1024,
+  "sampling_rate": 16000,
+  "test_size": 0.2,
+  "random_seed": 42
+}

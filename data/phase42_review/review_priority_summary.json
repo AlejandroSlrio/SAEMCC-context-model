@@ -1,0 +1,27 @@
+{
+  "target_per_class": 500,
+  "clean_counts": {
+    "speech": 799,
+    "impulsive": 409,
+    "mechanical": 353,
+    "alarms": 167
+  },
+  "review_counts": {
+    "alarms": 804,
+    "impulsive": 751,
+    "speech": 547,
+    "mechanical": 454
+  },
+  "needed_from_review": {
+    "alarms": 333,
+    "speech": 0,
+    "impulsive": 91,
+    "mechanical": 147
+  },
+  "selected_for_manual_review": {
+    "alarms": 333,
+    "speech": 0,
+    "impulsive": 91,
+    "mechanical": 147
+  }
+}

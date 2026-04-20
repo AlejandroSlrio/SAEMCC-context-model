@@ -1,0 +1,12 @@
+{
+  "target_per_class": 600,
+  "final_counts": {
+    "speech": 799,
+    "mechanical": 600,
+    "alarms": 600,
+    "impulsive": 600
+  },
+  "total_samples": 2599,
+  "augmented_samples": 871,
+  "original_samples": 1728
+}

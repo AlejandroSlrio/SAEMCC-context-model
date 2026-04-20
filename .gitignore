@@ -1,0 +1,12 @@
+__pycache__/ 
+.venv/ 
+*.pyc 
+*.wav 
+review_wavs/ 
+accepted_review_wavs/ 
+X.npy 
+X_train.npy 
+X_test.npy 
+y.npy 
+y_train.npy 
+y_test.npy 
